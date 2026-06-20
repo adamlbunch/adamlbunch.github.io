@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dogopedia</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fbfbf7;
+      --ink: #232420;
+      --muted: #6d716a;
+      --line: #d9ddd3;
+      --card: #ffffff;
+      --accent: #1f7a4d;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #10120f;
+        --ink: #f0f2ea;
+        --muted: #a4aa9f;
+        --line: #33382f;
+        --card: #171a15;
+        --accent: #7fdda7;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: ui-serif, Georgia, Cambria, "Times New Roman", serif;
+      line-height: 1.55;
+    }
+
+    main {
+      width: min(760px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 72px 0;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(44px, 12vw, 82px);
+      line-height: 0.95;
+      font-style: italic;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 0 0 22px;
+      font-size: 19px;
+      color: var(--muted);
+    }
+
+    nav {
+      display: grid;
+      gap: 12px;
+      margin-top: 34px;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    nav a {
+      display: block;
+      padding: 18px 20px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--card);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 21px;
+      font-weight: 700;
+    }
+
+    nav span {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 15px;
+      font-weight: 400;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Dogopedia</h1>
+    <p>An offline dog encyclopedia app for iPhone.</p>
+    <nav aria-label="Dogopedia pages">
+      <a href="./privacy/">Privacy Policy <span>Required App Store privacy policy URL.</span></a>
+      <a href="./support/">Support <span>Support contact and basic troubleshooting.</span></a>
+      <a href="./attribution/">Attribution <span>Wikipedia and license information.</span></a>
+    </nav>
+  </main>
+</body>
+</html>
